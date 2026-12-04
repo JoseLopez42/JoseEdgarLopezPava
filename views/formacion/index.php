@@ -2,7 +2,7 @@
 
 <div class="titulo">
     <div><h1>Fichas de formación</h1><p>Se cargan por CSV antes de cargar los usuarios</p></div>
-    <a class="btn sec" href="plantillas/formacion.csv" download>Descargar plantilla</a>
+    <a class="btn sec" href="otros/plantillas/formacion.csv" download>Descargar plantilla</a>
 </div>
 
 <form class="zona-csv" method="POST" action="index.php?action=fichas" enctype="multipart/form-data">

@@ -3,7 +3,7 @@
 <div class="titulo">
     <div><h1>Cargar equipos desde CSV</h1><p>Los tipos y ambientes nuevos se crean solos. Todos quedan Disponibles.</p></div>
     <div class="acciones">
-        <a class="btn sec" href="plantillas/equipos.csv" download>Descargar plantilla</a>
+        <a class="btn sec" href="otros/plantillas/equipos.csv" download>Descargar plantilla</a>
         <a class="btn sec" href="index.php?action=equipos">Volver</a>
     </div>
 </div>

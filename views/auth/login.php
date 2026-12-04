@@ -35,6 +35,13 @@
         </label>
 
         <button class="btn" type="submit">Ingresar</button>
+
+        <!-- Credenciales de prueba para la presentación -->
+        <div class="aviso info">
+            <b>Credenciales para que no se olviden:</b><br>
+            correo: jose@gmail.com<br>
+            contraseña: 1065581109
+        </div>
     </form>
 </div>
 

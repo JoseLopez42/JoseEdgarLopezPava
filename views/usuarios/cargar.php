@@ -3,7 +3,7 @@
 <div class="titulo">
     <div><h1>Cargar usuarios desde CSV</h1><p>La ficha de cada usuario debe existir antes (menú Fichas)</p></div>
     <div class="acciones">
-        <a class="btn sec" href="plantillas/usuarios.csv" download>Descargar plantilla</a>
+        <a class="btn sec" href="otros/plantillas/usuarios.csv" download>Descargar plantilla</a>
         <a class="btn sec" href="index.php?action=usuarios">Volver</a>
     </div>
 </div>
